@@ -1,0 +1,73 @@
+{
+  "manifest_version": "0.3",
+  "name": "ado-server-mcp",
+  "display_name": "MCP Server for Azure DevOps Server",
+  "version": "0.1.0",
+  "description": "Work items, pull requests, pipelines, test plans and wiki of an on-premises Azure DevOps Server.",
+  "author": { "name": "JR DevTools", "email": "support@jr-devtools.com", "url": "https://jr-devtools.com" },
+  "homepage": "https://jr-devtools.com",
+  "support": "https://github.com/JeroenRe/jr-devtools-feedback/issues",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": ["azure-devops-server", "tfs", "on-premises", "mcp"],
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/dist/index.js",
+        "--url",
+        "${user_config.collection_url}"
+      ],
+      "env": {
+        "ADO_MCP_PAT": "${user_config.pat}",
+        "ADO_MCP_PROJECTS": "${user_config.projects}",
+        "ADO_MCP_CA_FILE": "${user_config.ca_file}",
+        "ADO_MCP_READ_ONLY": "${user_config.read_only}"
+      }
+    }
+  },
+  "tools": [
+    { "name": "ado_server_status", "description": "Show connection, plan and usage." }
+  ],
+  "tools_generated": true,
+  "user_config": {
+    "collection_url": {
+      "type": "string",
+      "title": "Collection URL",
+      "description": "For example https://ado.example.local/DefaultCollection",
+      "required": true
+    },
+    "pat": {
+      "type": "string",
+      "title": "Personal access token",
+      "description": "PAT with the scopes you want the assistant to have. Stored in the system keychain.",
+      "sensitive": true,
+      "required": true
+    },
+    "projects": {
+      "type": "string",
+      "title": "Allowed projects",
+      "description": "Comma-separated project names. Leave empty for all projects.",
+      "default": "",
+      "required": false
+    },
+    "ca_file": {
+      "type": "file",
+      "title": "CA certificate file",
+      "description": "Optional PEM file with your internal CA, if the server uses a certificate from a private CA.",
+      "required": false
+    },
+    "read_only": {
+      "type": "boolean",
+      "title": "Read-only",
+      "description": "Do not load any tool that changes data.",
+      "default": true,
+      "required": false
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=22.0.0" }
+  }
+}

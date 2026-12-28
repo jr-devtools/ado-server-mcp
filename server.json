@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.jr-devtools/ado-server-mcp",
+  "title": "MCP Server for Azure DevOps Server",
+  "description": "MCP server for Azure DevOps Server (on-premises): work items, pull requests, pipelines, test plans and wiki.",
+  "version": "0.1.0",
+  "websiteUrl": "https://jr-devtools.com",
+  "repository": {
+    "url": "https://github.com/jr-devtools/ado-server-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@jr-devtools/ado-server-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "ADO_MCP_URL",
+          "description": "Collection URL, e.g. https://ado.example.local/DefaultCollection",
+          "isRequired": true
+        },
+        {
+          "name": "ADO_MCP_PAT",
+          "description": "Personal access token. Leave empty to use NTLM (ADO_MCP_USERNAME, ADO_MCP_PASSWORD).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "ADO_MCP_PROJECTS",
+          "description": "Comma-separated list of projects the server may access. Empty means all projects.",
+          "isRequired": false
+        },
+        {
+          "name": "ADO_MCP_READ_ONLY",
+          "description": "Set to true to load no write tools.",
+          "isRequired": false
+        },
+        {
+          "name": "ADO_MCP_CA_FILE",
+          "description": "Path to a PEM file with extra trusted CA certificates (internal CA).",
+          "isRequired": false
+        },
+        {
+          "name": "ADO_MCP_LICENSE",
+          "description": "Path to a Pro licence file or the licence itself. Not needed after running 'ado-server-mcp activate'.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

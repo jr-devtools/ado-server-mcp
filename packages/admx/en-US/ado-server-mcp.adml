@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>MCP Server for Azure DevOps Server</displayName>
+  <description>Managed policy for the JR DevTools MCP Server for Azure DevOps Server.</description>
+  <resources>
+    <stringTable>
+      <string id="JRDevTools">JR DevTools</string>
+      <string id="AdoServerMcp">MCP Server for Azure DevOps Server</string>
+      <string id="SUPPORTED_AdoServerMcp">MCP Server for Azure DevOps Server 0.1 or later</string>
+      <string id="PolicyFile">Policy file</string>
+      <string id="PolicyFile_Help">Path to a JSON policy file, for example on a file share. The policy always applies; users can add restrictions with their own policy but never remove these. If the file cannot be read or is invalid, the MCP server does not start. Environment variables such as %ProgramData% are expanded.</string>
+      <string id="PolicyJson">Policy (JSON)</string>
+      <string id="PolicyJson_Help">The policy itself as JSON, one line per row. It is combined with the policy file (if any) and with the policy in the collection. The most restrictive setting wins. If the JSON is invalid, the MCP server does not start.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="PolicyFile">
+        <textBox refId="PolicyFile">
+          <label>Path to the policy file:</label>
+        </textBox>
+      </presentation>
+      <presentation id="PolicyJson">
+        <multiTextBox refId="PolicyJson" />
+      </presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

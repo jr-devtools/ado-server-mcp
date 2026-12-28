@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitions revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <policyNamespaces>
+    <target prefix="adoservermcp" namespace="JRDevTools.Policies.AdoServerMcp" />
+  </policyNamespaces>
+  <resources minRequiredRevision="1.0" />
+  <supportedOn>
+    <definitions>
+      <definition name="SUPPORTED_AdoServerMcp" displayName="$(string.SUPPORTED_AdoServerMcp)" />
+    </definitions>
+  </supportedOn>
+  <categories>
+    <category name="JRDevTools" displayName="$(string.JRDevTools)" />
+    <category name="AdoServerMcp" displayName="$(string.AdoServerMcp)">
+      <parentCategory ref="JRDevTools" />
+    </category>
+  </categories>
+  <policies>
+    <policy name="PolicyFile" class="Machine" displayName="$(string.PolicyFile)" explainText="$(string.PolicyFile_Help)" presentation="$(presentation.PolicyFile)" key="Software\Policies\JR DevTools\ado-server-mcp">
+      <parentCategory ref="AdoServerMcp" />
+      <supportedOn ref="SUPPORTED_AdoServerMcp" />
+      <elements>
+        <text id="PolicyFile" valueName="PolicyFile" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="PolicyJson" class="Machine" displayName="$(string.PolicyJson)" explainText="$(string.PolicyJson_Help)" presentation="$(presentation.PolicyJson)" key="Software\Policies\JR DevTools\ado-server-mcp">
+      <parentCategory ref="AdoServerMcp" />
+      <supportedOn ref="SUPPORTED_AdoServerMcp" />
+      <elements>
+        <multiText id="PolicyJson" valueName="PolicyJson" />
+      </elements>
+    </policy>
+  </policies>
+</policyDefinitions>

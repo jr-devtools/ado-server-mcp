@@ -1,0 +1,66 @@
+{
+  "name": "@jr-devtools/ado-server-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Azure DevOps Server (on-premises): work items, pull requests, pipelines, test plans and wiki for Copilot, Claude and local models.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": "JR DevTools <support@jr-devtools.com>",
+  "homepage": "https://jr-devtools.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jr-devtools/ado-server-mcp.git"
+  },
+  "bugs": "https://github.com/JeroenRe/jr-devtools-feedback/issues",
+  "type": "module",
+  "bin": {
+    "ado-server-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md",
+    "SECURITY.md",
+    "PRIVACY.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "mcp",
+    "azure-devops-server",
+    "tfs",
+    "on-premises",
+    "copilot",
+    "claude"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/index.js',0o755)\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "start": "node dist/index.js",
+    "prepack": "npm run build",
+    "package:npm": "mkdir -p build && npm pack --pack-destination build",
+    "package:mcpb": "node scripts/build-mcpb.mjs",
+    "package:vscode": "npm run build && npm --prefix packages/vscode run package",
+    "package:offline": "node scripts/build-offline-zip.mjs",
+    "package:all": "npm run package:npm && npm run package:mcpb && npm run package:vscode && npm run package:offline"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "js-md4": "^0.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^20.19.43",
+    "@vitest/coverage-v8": "^4.1.12",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.12"
+  },
+  "mcpName": "com.jr-devtools/ado-server-mcp"
+}
