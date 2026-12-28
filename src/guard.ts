@@ -5,7 +5,7 @@ import { existsSync } from "node:fs";
 import { LICENSE_PUBLIC_KEYS, licenseFilePath, readLicense, verifyLicense, type LicensePayload } from "./licensing/license.js";
 import { FREE_WRITES_PER_MONTH, TRIAL_DAYS, UsageStore } from "./licensing/usage.js";
 
-export const BUY_URL = "https://jr-devtools.com/ado-server-mcp/pricing/";
+export const BUY_URL = "https://jr-devtools.com/azure-devops-server-mcp/pricing/";
 
 export class PolicyError extends Error {}
 

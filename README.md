@@ -21,7 +21,7 @@ You need your collection URL, for example `https://ado.example.local/DefaultColl
 
 ### VS Code
 
-Install the extension **JR DevTools: MCP Server for Azure DevOps Server** ([Marketplace link: placeholder](https://marketplace.visualstudio.com/)). It bundles the server and starts it with `node` from your PATH (Node 22 or newer; set `adoServerMcp.nodePath` to use another one). If `node` is not on the PATH VS Code sees, the extension also tries the standard install folder and otherwise shows what is missing. Set the collection URL and PAT in the extension settings; the PAT is kept in VS Code SecretStorage. The server gets it at startup from the extension over a local channel (a named pipe or a user-only socket, with a random key kept in SecretStorage), so it never appears in a settings or MCP configuration file.
+Install the extension **JR DevTools: MCP Server for Azure DevOps Server** ([Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jr-devtools.ado-server-mcp)). It bundles the server and starts it with `node` from your PATH (Node 22 or newer; set `adoServerMcp.nodePath` to use another one). If `node` is not on the PATH VS Code sees, the extension also tries the standard install folder and otherwise shows what is missing. Set the collection URL and PAT in the extension settings; the PAT is kept in VS Code SecretStorage. The server gets it at startup from the extension over a local channel (a named pipe or a user-only socket, with a random key kept in SecretStorage), so it never appears in a settings or MCP configuration file.
 
 ### Claude Code
 
@@ -35,7 +35,7 @@ Needs Node 22 or newer.
 
 ### Claude Desktop
 
-Download the `.mcpb` bundle from the [releases page](https://github.com/jr-devtools/ado-server-mcp/releases) (or the download page on jr-devtools.com) and open it. Claude Desktop asks for the URL and PAT. It runs the server with its built-in Node, so no separate Node install is needed.
+Download the `.mcpb` bundle from the [latest release](https://github.com/jr-devtools/ado-server-mcp/releases/latest) and open it. Claude Desktop asks for the URL and PAT. It runs the server with its built-in Node, so no separate Node install is needed.
 
 ### GitHub Copilot CLI and other MCP clients
 
@@ -57,7 +57,7 @@ Some clients use `mcpServers` instead of `servers`; the content is the same. Pre
 
 ### Offline install
 
-For servers without internet or npm access, the download page offers a zip containing an npm tarball that includes its dependencies, the `.vsix` and the `.mcpb`. Install the tarball with `npm install -g ./jr-devtools-ado-server-mcp-<version>.tgz`, then run `ado-server-mcp --url ...`. Pro licences are verified offline.
+For servers without internet or npm access, the [latest release](https://github.com/jr-devtools/ado-server-mcp/releases/latest) has an `-offline.zip` containing an npm tarball that includes its dependencies, the `.vsix` and the `.mcpb`. Install the tarball with `npm install -g ./jr-devtools-ado-server-mcp-<version>.tgz`, then run `ado-server-mcp --url ...`. Pro licences are verified offline.
 
 ## Authentication
 
@@ -211,7 +211,7 @@ More in [SECURITY.md](SECURITY.md).
 | Business | up to 100 | $690 |
 | Enterprise | unlimited | $1,490 |
 
-Buy a licence at <https://jr-devtools.com/ado-server-mcp/pricing/>.
+Buy a licence at <https://jr-devtools.com/azure-devops-server-mcp/pricing/>.
 
 ### Activation
 
