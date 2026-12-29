@@ -1,0 +1,55 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Never paste a PAT, password, internal host name, project or repository names, or customer data.
+        Need to share something private? Email support@jr-devtools.com and mention this issue.
+  - type: input
+    id: version
+    attributes:
+      label: Server version
+      description: Run `ado-server-mcp status`, or see the extension version in VS Code.
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options:
+        - VS Code (extension)
+        - Claude Desktop (.mcpb)
+        - Claude Code
+        - GitHub Copilot CLI
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: ado
+    attributes:
+      label: Azure DevOps Server version
+      placeholder: e.g. 2022.2
+    validations:
+      required: true
+  - type: dropdown
+    id: auth
+    attributes:
+      label: Authentication
+      options: [PAT, NTLM]
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The prompt or tool call, and what you did.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+      description: Include the error message, with secrets and host names removed.
+    validations:
+      required: true

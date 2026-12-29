@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/jr-devtools/ado-server-mcp.git"
   },
-  "bugs": "https://github.com/JeroenRe/jr-devtools-feedback/issues",
+  "bugs": "https://github.com/jr-devtools/ado-server-mcp/issues",
   "type": "module",
   "bin": {
     "ado-server-mcp": "dist/index.js"

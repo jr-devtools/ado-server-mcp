@@ -5,7 +5,7 @@ read, audit and modify the code for internal use, but not redistribute it.
 
 ## Reporting bugs and requesting features
 
-Open an issue at <https://github.com/JeroenRe/jr-devtools-feedback/issues> with the label `ado-server-mcp`. Include the
+Open an issue at <https://github.com/jr-devtools/ado-server-mcp/issues>. Include the
 server version (`ado-server-mcp status`), your Azure DevOps Server version, the MCP client, and the steps to reproduce.
 Never paste a PAT, password, internal host name or customer data; issues are public.
 

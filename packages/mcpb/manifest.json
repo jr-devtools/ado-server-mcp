@@ -6,7 +6,7 @@
   "description": "Work items, pull requests, pipelines, test plans and wiki of an on-premises Azure DevOps Server.",
   "author": { "name": "JR DevTools", "email": "support@jr-devtools.com", "url": "https://jr-devtools.com" },
   "homepage": "https://jr-devtools.com",
-  "support": "https://github.com/JeroenRe/jr-devtools-feedback/issues",
+  "support": "https://github.com/jr-devtools/ado-server-mcp/issues",
   "license": "SEE LICENSE IN LICENSE.md",
   "icon": "icon.png",
   "keywords": ["azure-devops-server", "tfs", "on-premises", "mcp"],

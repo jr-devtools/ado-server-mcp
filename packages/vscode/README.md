@@ -53,7 +53,7 @@ The same server works with Claude Code, Claude Desktop, GitHub Copilot CLI and a
 
 ## Support
 
-- GitHub issues: <https://github.com/JeroenRe/jr-devtools-feedback/issues> with the label `ado-server-mcp`. Issues are public.
+- GitHub issues: <https://github.com/jr-devtools/ado-server-mcp/issues>. Issues are public.
 - Email: <support@jr-devtools.com>. Use email for anything that includes internal server names or customer data.
 
 Source-available under the terms in [LICENSE.md](https://github.com/jr-devtools/ado-server-mcp/blob/main/LICENSE.md).
