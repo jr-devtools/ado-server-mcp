@@ -4,6 +4,7 @@
   "description": "Registers an MCP server for on-premises Azure DevOps Server (work items, pull requests, pipelines, test plans, wiki) with Copilot agent mode.",
   "version": "0.1.0",
   "publisher": "jr-devtools",
+  "icon": "icon.png",
   "license": "SEE LICENSE IN LICENSE.md",
   "homepage": "https://jr-devtools.com",
   "repository": { "type": "git", "url": "https://github.com/jr-devtools/ado-server-mcp.git" },

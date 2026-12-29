@@ -8,6 +8,7 @@
   "homepage": "https://jr-devtools.com",
   "support": "https://github.com/JeroenRe/jr-devtools-feedback/issues",
   "license": "SEE LICENSE IN LICENSE.md",
+  "icon": "icon.png",
   "keywords": ["azure-devops-server", "tfs", "on-premises", "mcp"],
   "server": {
     "type": "node",

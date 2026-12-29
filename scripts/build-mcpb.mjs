@@ -24,6 +24,7 @@ cpSync(join(root, "dist"), join(stage, "dist"), { recursive: true });
 for (const f of ["package.json", "package-lock.json", "LICENSE.md", "PRIVACY.md", "SECURITY.md", "README.md"]) {
   if (existsSync(join(root, f))) cpSync(join(root, f), join(stage, f));
 }
+cpSync(join(root, "packages", "mcpb", "icon.png"), join(stage, "icon.png"));
 const manifest = JSON.parse(readFileSync(join(root, "packages", "mcpb", "manifest.json"), "utf8"));
 manifest.version = pkg.version;
 writeFileSync(join(stage, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
