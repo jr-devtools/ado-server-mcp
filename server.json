@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.jr-devtools/ado-server-mcp",
   "title": "MCP Server for Azure DevOps Server",
-  "description": "MCP server for Azure DevOps Server (on-premises): work items, pull requests, pipelines, test plans and wiki.",
+  "description": "MCP server for Azure DevOps Server (on-premises): work items, PRs, pipelines, test plans and wiki.",
   "version": "1.0.0",
   "websiteUrl": "https://jr-devtools.com",
   "repository": {

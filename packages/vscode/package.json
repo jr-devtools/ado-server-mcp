@@ -2,39 +2,127 @@
   "name": "ado-server-mcp",
   "displayName": "MCP Server for Azure DevOps Server",
   "description": "Registers an MCP server for on-premises Azure DevOps Server (work items, pull requests, pipelines, test plans, wiki) with Copilot agent mode.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "jr-devtools",
   "icon": "icon.png",
   "license": "SEE LICENSE IN LICENSE.md",
   "homepage": "https://jr-devtools.com",
-  "repository": { "type": "git", "url": "https://github.com/jr-devtools/ado-server-mcp.git" },
-  "engines": { "vscode": "^1.101.0" },
-  "categories": ["AI", "Other"],
-  "keywords": ["mcp", "azure devops server", "tfs", "copilot"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jr-devtools/ado-server-mcp.git"
+  },
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "azure devops server",
+    "tfs",
+    "copilot"
+  ],
   "main": "./out/extension.js",
-  "activationEvents": ["onStartupFinished"],
-  "extensionKind": ["workspace"],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
   "contributes": {
     "mcpServerDefinitionProviders": [
-      { "id": "adoServerMcp", "label": "Azure DevOps Server" }
+      {
+        "id": "adoServerMcp",
+        "label": "Azure DevOps Server"
+      }
     ],
     "commands": [
-      { "command": "adoServerMcp.setPat", "title": "Set Personal Access Token", "category": "ADO Server MCP" },
-      { "command": "adoServerMcp.setNtlmPassword", "title": "Set NTLM Password", "category": "ADO Server MCP" }
+      {
+        "command": "adoServerMcp.setPat",
+        "title": "Set Personal Access Token",
+        "category": "ADO Server MCP"
+      },
+      {
+        "command": "adoServerMcp.setNtlmPassword",
+        "title": "Set NTLM Password",
+        "category": "ADO Server MCP"
+      }
     ],
     "configuration": {
       "title": "ADO Server MCP",
       "properties": {
-        "adoServerMcp.collectionUrl": { "type": "string", "default": "", "description": "Collection URL, e.g. https://ado.example.local/DefaultCollection" },
-        "adoServerMcp.authentication": { "type": "string", "enum": ["pat", "ntlm"], "default": "pat", "description": "Authentication method. The secret is stored in VS Code SecretStorage, never in settings." },
-        "adoServerMcp.ntlmUsername": { "type": "string", "default": "", "description": "NTLM user name (DOMAIN\\user or user@domain)." },
-        "adoServerMcp.projects": { "type": "array", "items": { "type": "string" }, "default": [], "description": "Only allow these projects. Empty means all projects." },
-        "adoServerMcp.readOnly": { "type": "boolean", "default": false, "description": "Do not load any tool that changes data." },
-        "adoServerMcp.allowWrite": { "type": "array", "items": { "type": "string", "enum": ["core", "wit", "work", "repos", "pipelines", "testplan", "wiki", "search"] }, "default": [], "description": "Only load write tools for these domains. Empty means all loaded domains." },
-        "adoServerMcp.caFile": { "type": "string", "default": "", "description": "PEM file with extra trusted CA certificates (internal CA)." },
-        "adoServerMcp.useSystemCa": { "type": "boolean", "default": false, "description": "Also trust the operating system certificate store (needs Node 22.15 or newer)." },
-        "adoServerMcp.licenseFile": { "type": "string", "default": "", "description": "Path to a Pro licence file. Not needed after running 'ado-server-mcp activate'." },
-        "adoServerMcp.nodePath": { "type": "string", "default": "node", "description": "Node.js 22+ executable used to start the server. Defaults to 'node' from PATH." }
+        "adoServerMcp.collectionUrl": {
+          "type": "string",
+          "default": "",
+          "description": "Collection URL, e.g. https://ado.example.local/DefaultCollection"
+        },
+        "adoServerMcp.authentication": {
+          "type": "string",
+          "enum": [
+            "pat",
+            "ntlm"
+          ],
+          "default": "pat",
+          "description": "Authentication method. The secret is stored in VS Code SecretStorage, never in settings."
+        },
+        "adoServerMcp.ntlmUsername": {
+          "type": "string",
+          "default": "",
+          "description": "NTLM user name (DOMAIN\\user or user@domain)."
+        },
+        "adoServerMcp.projects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Only allow these projects. Empty means all projects."
+        },
+        "adoServerMcp.readOnly": {
+          "type": "boolean",
+          "default": false,
+          "description": "Do not load any tool that changes data."
+        },
+        "adoServerMcp.allowWrite": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "core",
+              "wit",
+              "work",
+              "repos",
+              "pipelines",
+              "testplan",
+              "wiki",
+              "search"
+            ]
+          },
+          "default": [],
+          "description": "Only load write tools for these domains. Empty means all loaded domains."
+        },
+        "adoServerMcp.caFile": {
+          "type": "string",
+          "default": "",
+          "description": "PEM file with extra trusted CA certificates (internal CA)."
+        },
+        "adoServerMcp.useSystemCa": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also trust the operating system certificate store (needs Node 22.15 or newer)."
+        },
+        "adoServerMcp.licenseFile": {
+          "type": "string",
+          "default": "",
+          "description": "Path to a Pro licence file. Not needed after running 'ado-server-mcp activate'."
+        },
+        "adoServerMcp.nodePath": {
+          "type": "string",
+          "default": "node",
+          "description": "Node.js 22+ executable used to start the server. Defaults to 'node' from PATH."
+        }
       }
     }
   },
