@@ -1,6 +1,6 @@
 {
   "name": "@jr-devtools/ado-server-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "MCP server for Azure DevOps Server (on-premises): work items, pull requests, pipelines, test plans and wiki for Copilot, Claude and local models.",
   "license": "SEE LICENSE IN LICENSE.md",
   "author": "JR DevTools <support@jr-devtools.com>",

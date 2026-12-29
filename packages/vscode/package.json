@@ -2,7 +2,7 @@
   "name": "ado-server-mcp",
   "displayName": "MCP Server for Azure DevOps Server",
   "description": "Registers an MCP server for on-premises Azure DevOps Server (work items, pull requests, pipelines, test plans, wiki) with Copilot agent mode.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "publisher": "jr-devtools",
   "icon": "icon.png",
   "license": "SEE LICENSE IN LICENSE.md",

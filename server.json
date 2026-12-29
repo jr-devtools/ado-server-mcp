@@ -3,7 +3,7 @@
   "name": "com.jr-devtools/ado-server-mcp",
   "title": "MCP Server for Azure DevOps Server",
   "description": "MCP server for Azure DevOps Server (on-premises): work items, pull requests, pipelines, test plans and wiki.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "websiteUrl": "https://jr-devtools.com",
   "repository": {
     "url": "https://github.com/jr-devtools/ado-server-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@jr-devtools/ado-server-mcp",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "runtimeHint": "npx",
       "transport": { "type": "stdio" },
       "environmentVariables": [

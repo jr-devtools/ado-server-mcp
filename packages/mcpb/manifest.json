@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "ado-server-mcp",
   "display_name": "MCP Server for Azure DevOps Server",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Work items, pull requests, pipelines, test plans and wiki of an on-premises Azure DevOps Server.",
   "author": { "name": "JR DevTools", "email": "support@jr-devtools.com", "url": "https://jr-devtools.com" },
   "homepage": "https://jr-devtools.com",
